@@ -1,0 +1,79 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: black;
+    font-family: 'Poppins', sans-serif;
+    padding: 20px;
+}
+
+.btn-menu {
+    display: none;
+    margin: 20px auto;
+    background-color: #8133ff;
+    color: white;
+}
+
+
+
+.container-buttons {
+    margin: 30px 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+    flex-wrap: wrap; 
+}
+
+button {
+    background-color: #79cb15;
+    border: none;
+    border-radius: 5px;
+    color: black;
+    padding: 10px;
+    cursor: pointer;
+    font-weight: bold;
+    min-width: 110px;
+}
+
+button:hover {
+    opacity: 0.8;
+}
+
+
+ul {
+    list-style: none;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    gap: 20px;
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+li {
+    border: 2px solid #8133ff;
+    border-radius: 10px;
+    padding: 15px;
+    text-align: center;
+}
+
+img {
+    width: 100%;
+    max-width: 180px;
+    height: auto;
+    margin-bottom: 10px;
+}
+
+p {
+    color: white;
+    margin-bottom: 5px;
+}
+
+.item-price {
+    font-weight: bold;
+    color: #79cb15;
+    font-size: 18px;
+}
